@@ -1,0 +1,41 @@
+{
+  "recepie": [
+    {
+      "title": "Bread Omelette",
+      "imgurl": "https://i.ytimg.com/vi/iaWYYEYAvkg/maxresdefault.jpg",
+      "videourl": "https://www.youtube.com/embed/iaWYYEYAvkg",
+      "ingredients": "Egg\nBread\nButter",
+      "id": 5
+    },
+    {
+      "title": "Garlic pickle",
+      "imgurl": "https://i.ytimg.com/vi/B2ntCLr4Wdc/maxresdefault.jpg",
+      "videourl": "https://www.youtube.com/embed/Pe37RVGv5qU",
+      "ingredients": "Garlic\nOil\nChilli powder",
+      "id": 6
+    },
+    {
+      "title": "Rava Kesari",
+      "imgurl": "https://i.ytimg.com/vi/9ZzWfnrcthU/maxresdefault.jpg",
+      "videourl": "https://www.youtube.com/embed/4Dim4e6kTfs",
+      "ingredients": "Rava\nGhee\nSugar",
+      "id": 7
+    }
+  ],
+  "favorite": [
+    {
+      "title": "Bread Omelette",
+      "imgurl": "https://i.ytimg.com/vi/iaWYYEYAvkg/maxresdefault.jpg",
+      "videourl": "https://www.youtube.com/embed/iaWYYEYAvkg",
+      "ingredients": "Egg\nBread\nButter",
+      "id": 5
+    },
+    {
+      "title": "Rava Kesari",
+      "imgurl": "https://i.ytimg.com/vi/9ZzWfnrcthU/maxresdefault.jpg",
+      "videourl": "https://www.youtube.com/embed/4Dim4e6kTfs",
+      "ingredients": "Rava\nGhee\nSugar",
+      "id": 7
+    }
+  ]
+}
